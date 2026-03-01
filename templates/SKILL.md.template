@@ -1,0 +1,46 @@
+---
+name: {{SKILL_NAME}}
+description: {{SKILL_DESCRIPTION}}
+# Uncomment and configure as needed:
+# disable-model-invocation: true
+# user-invocable: true
+# allowed-tools: Read, Grep, Glob
+# context: fork
+# agent: Explore
+# argument-hint: [args]
+# metadata:
+#   openclaw:
+#     requires:
+#       env: []
+#       bins: []
+---
+
+# {{SKILL_NAME}}
+
+## Purpose
+
+Describe what this skill does and when it should be used.
+
+## Steps
+
+1. First, do this
+2. Then, do this
+3. Finally, do this
+
+## Guidelines
+
+- Keep outputs concise and actionable
+- Follow project conventions
+- Handle errors gracefully
+
+## Arguments
+
+This skill accepts: `$ARGUMENTS`
+
+Example: `/{{SKILL_NAME}} some-input`
+
+## Examples
+
+**Input:** `/{{SKILL_NAME}} example-argument`
+
+**Expected behavior:** Describe what the agent should do.

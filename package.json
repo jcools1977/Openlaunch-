@@ -1,0 +1,26 @@
+{
+  "name": "clawhub-skill-publisher",
+  "version": "1.0.0",
+  "description": "A bot that scans repos, validates skills, and publishes them to ClawHub",
+  "main": "src/index.js",
+  "bin": {
+    "clawhub-publish": "./src/index.js"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "scan": "node src/index.js --scan",
+    "validate": "node src/index.js --validate",
+    "publish": "node src/index.js --publish",
+    "status": "node src/index.js --status"
+  },
+  "keywords": [
+    "clawhub",
+    "openclaw",
+    "claude-code",
+    "skills",
+    "publisher",
+    "agent-skills"
+  ],
+  "license": "MIT"
+}
